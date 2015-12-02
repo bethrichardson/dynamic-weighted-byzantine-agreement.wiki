@@ -1,4 +1,3 @@
-# Dynamic Weighted Byzantine Agreement
 #### By Beth Richardson, Neel Shah, and Lifan Zhang
 
 ## Abstract
